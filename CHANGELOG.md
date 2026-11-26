@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-11-26)
+
+### Fixed
+
+- Corrected GitHub repository URLs in the gem metadata and documentation.
+
 ## 0.2.0 (2026-11-26)
 
 ### Added

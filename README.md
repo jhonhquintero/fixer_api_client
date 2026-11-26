@@ -215,7 +215,7 @@ The cache is not shared across processes, workers or containers. Each process st
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/mr-sudaca/fixer_api_client.git
+git clone https://github.com/jhonhquintero/fixer_api_client.git
 cd fixer_api_client
 bin/setup
 bundle exec rspec
@@ -254,7 +254,7 @@ To publish a new release, update `lib/fixer_api_client/version.rb` and the chang
 
 ## Contributing
 
-Bug reports and pull requests are welcome at [GitHub](https://github.com/mr-sudaca/fixer_api_client).
+Bug reports and pull requests are welcome at [GitHub](https://github.com/jhonhquintero/fixer_api_client).
 
 ## License
 
